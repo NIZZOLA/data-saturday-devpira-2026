@@ -1,5 +1,8 @@
 # Data Saturday DevPira 2026 — Demos
 
+Este repositório contém o material de demonstração da palestra apresentada no
+[DevPira Data Saturday Piracicaba 2026](https://eventiza.com.br/evento/devpira-datasaturday-piracicaba-2026).
+
 A collection of progressive demos showcasing how to build **AI Agents** with the
 [Microsoft Agents SDK for .NET](https://github.com/microsoft/agents) (`Microsoft.Agents.AI`) backed by **Azure OpenAI**.
 
